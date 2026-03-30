@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fx:id="scrollPane" fitToWidth="true" styleClass="scroll-pane" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+    <content>
+        <VBox spacing="5.0" styleClass="management-page">
+
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+
+            <!-- Header Section -->
+            <HBox alignment="CENTER_LEFT" spacing="20.0" styleClass="page-header">
+                <VBox>
+                    <Label styleClass="page-title" text="Manajemen Pengiriman">
+                        <font>
+                            <Font name="System Bold" size="20.0" />
+                        </font>
+                    </Label>
+                    <Label styleClass="page-subtitle" text="Kelola semua pengiriman dalam sistem">
+                        <VBox.margin>
+                            <Insets top="10.0" />
+                        </VBox.margin>
+                    </Label>
+                </VBox>
+                <Region HBox.hgrow="ALWAYS" />
+                <Button onAction="#refreshTable" styleClass="refresh-btn" text="Refresh" />
+            </HBox>
+
+            <Separator>
+                <VBox.margin>
+                    <Insets bottom="10.0" top="10.0" />
+                </VBox.margin>
+            </Separator>
+
+            <!-- Filters Section -->
+            <VBox spacing="15.0" styleClass="filters-section">
+                <Label styleClass="section-title" text="Filter dan Pencarian">
+                    <VBox.margin>
+                        <Insets top="5.0" />
+                    </VBox.margin>
+                </Label>
+                <HBox alignment="CENTER_LEFT" spacing="15.0">
+                    <!-- Search -->
+                    <VBox spacing="5.0">
+                        <Label styleClass="filter-label" text="Pencarian:">
+                            <VBox.margin>
+                                <Insets bottom="5.0" />
+                            </VBox.margin>
+                        </Label>
+                        <TextField fx:id="searchField" prefWidth="300.0" promptText="Cari berdasarkan ID, kota, nama..." styleClass="search-field" />
+                    </VBox>
+                    <!-- Type Filter -->
+                    <VBox spacing="5.0">
+                        <Label styleClass="filter-label" text="Tipe:">
+                            <VBox.margin>
+                                <Insets bottom="5.0" />
+                            </VBox.margin>
+                        </Label>
+                        <ComboBox fx:id="typeFilter" styleClass="filter-combo" />
+                    </VBox>
+                    <!-- Status Filter -->
+                    <VBox spacing="5.0">
+                        <Label styleClass="filter-label" text="Status:">
+                            <VBox.margin>
+                                <Insets bottom="5.0" />
+                            </VBox.margin>
+                        </Label>
+                        <ComboBox fx:id="statusFilter" styleClass="filter-combo" />
+                    </VBox>
+                    <Region HBox.hgrow="ALWAYS" />
+                    <Button onAction="#clearFilters" styleClass="clear-filters-btn" text="Bersihkan Filter">
+                        <HBox.margin>
+                            <Insets top="15.0" />
+                        </HBox.margin>
+                    </Button>
+                </HBox>
+            </VBox>
+
+            <Separator>
+                <VBox.margin>
+                    <Insets bottom="10.0" top="10.0" />
+                </VBox.margin>
+            </Separator>
+
+            <!-- Action Buttons -->
+            <HBox alignment="CENTER_LEFT" spacing="10.0" styleClass="action-buttons">
+                <Button fx:id="addDomesticBtn" onAction="#handleAddShipment" styleClass="action-btn primary" text="Tambah" />
+                <Separator orientation="VERTICAL" />
+                <Button fx:id="editBtn" onAction="#handleEditShipment" styleClass="action-btn secondary" text="Edit" />
+                <Button fx:id="deleteBtn" onAction="#deleteShipment" styleClass="action-btn danger" text="Hapus" />
+                <Button fx:id="viewDetailBtn" onAction="#handleTrackShipment" styleClass="action-btn info" text="Detail" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button fx:id="ExportPDF" onAction="#handleExport" styleClass="action-btn info" text="Export" HBox.hgrow="ALWAYS">
+               <HBox.margin>
+                  <Insets />
+               </HBox.margin>
+            </Button>
+                <VBox.margin>
+                    <Insets bottom="5.0" top="5.0" />
+                </VBox.margin>
+            </HBox>
+
+            <!-- Table Section -->
+            <VBox spacing="10.0" styleClass="table-section" VBox.vgrow="ALWAYS">
+                <VBox.margin>
+                    <Insets top="15.0" />
+                </VBox.margin>
+                <Label styleClass="section-title" text="Daftar Pengiriman">
+                    <VBox.margin>
+                        <Insets bottom="5.0" top="10.0" />
+                    </VBox.margin>
+                </Label>
+                <TableView fx:id="shipmentTable" styleClass="data-table" VBox.vgrow="ALWAYS">
+                    <columns>
+                        <TableColumn fx:id="idColumn" text="ID" />
+                        <TableColumn fx:id="typeColumn" prefWidth="100.0" text="Tipe" />
+                        <TableColumn fx:id="originColumn" prefWidth="120.0" text="Asal" />
+                        <TableColumn fx:id="destinationColumn" prefWidth="120.0" text="Tujuan" />
+                        <TableColumn fx:id="statusColumn" prefWidth="75.0" text="Status" />
+                        <TableColumn fx:id="senderColumn" prefWidth="135.0" text="Pengirim" />
+                        <TableColumn fx:id="receiverColumn" prefWidth="135.0" text="Penerima" />
+                        <TableColumn fx:id="courierColumn" prefWidth="150.0" text="Kurir" />
+                    </columns>
+                    <placeholder>
+                        <Label styleClass="no-data-label" text="Belum ada data pengiriman" />
+                    </placeholder>
+                </TableView>
+            </VBox>
+        </VBox>
+    </content>
+</ScrollPane>

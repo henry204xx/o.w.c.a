@@ -1,0 +1,7 @@
+{
+  "dataPath" : "data",
+  "fileFormat" : "json",
+  "plugins" : [ ],
+  "autoSaveInterval" : 10,
+  "theme" : "Quantum Dark"
+}

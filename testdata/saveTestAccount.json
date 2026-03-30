@@ -1,0 +1,11 @@
+[ {
+  "username" : "bantingtulang",
+  "password" : "HidupUntukKerja",
+  "profilePicture" : "budakkorporat.png",
+  "accountType" : "Courier"
+}, {
+  "username" : "helix",
+  "password" : "My lord",
+  "profilePicture" : "more.png",
+  "accountType" : "Admin"
+} ]

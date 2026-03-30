@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fx:id="scrollPane" fitToWidth="true" styleClass="scroll-pane" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+    <content>
+        <VBox spacing="10.0" styleClass="admin-dashboard">
+
+            <padding>
+                <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+            </padding>
+
+            <!-- Header Section -->
+            <HBox alignment="CENTER_LEFT" spacing="20.0" styleClass="dashboard-header">
+                <VBox>
+                    <Label fx:id="welcomeAdminLabel" styleClass="page-title" text="Selamat datang, Administrator">
+                        <font>
+                            <Font name="System Bold" size="24.0" />
+                        </font>
+                    </Label>
+                    <Label styleClass="dashboard-subtitle" text="Dashboard Administrator - O.W.C.A Logistics" />
+                </VBox>
+                <Region HBox.hgrow="ALWAYS" />
+                <Button fx:id="refresh" onAction="#refreshDashboard" styleClass="refresh-btn" text="Refresh" />
+            </HBox>
+
+            <Separator>
+                <VBox.margin>
+                    <Insets bottom="20.0" top="20.0" />
+                </VBox.margin>
+            </Separator>
+
+            <!-- Statistics Section -->
+            <VBox spacing="15.0">
+                <Label styleClass="section-title" text="Statistik Sistem" />
+
+                <GridPane fx:id="statsGrid" hgap="20.0" styleClass="stats-grid" vgap="15.0">
+                    <!-- Row 1: Main Statistics -->
+                    <VBox styleClass="stat-card primary" GridPane.columnIndex="0" GridPane.rowIndex="0">
+                        <Label fx:id="totalShipmentsLabel" styleClass="stat-number" text="0" />
+                        <Label styleClass="stat-label" text="Total Pengiriman" />
+                    </VBox>
+                    <VBox styleClass="stat-card secondary" GridPane.columnIndex="1" GridPane.rowIndex="0">
+                        <Label fx:id="totalParcelsLabel" styleClass="stat-number" text="0" />
+                        <Label styleClass="stat-label" text="Total Parsel" />
+                    </VBox>
+                    <VBox styleClass="stat-card tertiary" GridPane.columnIndex="2" GridPane.rowIndex="0">
+                        <Label fx:id="totalCouriersLabel" styleClass="stat-number" text="0" />
+                        <Label styleClass="stat-label" text="Total Kurir" />
+                    </VBox>
+                    <VBox styleClass="stat-card success" GridPane.columnIndex="3" GridPane.rowIndex="0">
+                        <Label fx:id="activeCouriersLabel" styleClass="stat-number" text="0" />
+                        <Label styleClass="stat-label" text="Kurir Aktif" />
+                    </VBox>
+
+                    <!-- Row 2: Shipment Status Statistics -->
+                    <VBox styleClass="stat-card warning" GridPane.columnIndex="0" GridPane.rowIndex="1">
+                        <Label fx:id="activeShipmentsLabel" styleClass="stat-number" text="0" />
+                        <Label styleClass="stat-label" text="Pengiriman Aktif" />
+                    </VBox>
+                    <VBox styleClass="stat-card success" GridPane.columnIndex="1" GridPane.rowIndex="1">
+                        <Label fx:id="completedShipmentsLabel" styleClass="stat-number" text="0" />
+                        <Label styleClass="stat-label" text="Selesai" />
+                    </VBox>
+                    <VBox styleClass="stat-card danger" GridPane.columnIndex="2" GridPane.rowIndex="1">
+                        <Label fx:id="failedShipmentsLabel" styleClass="stat-number" text="0" />
+                        <Label styleClass="stat-label" text="Gagal" />
+                    </VBox>
+                    <VBox styleClass="stat-card info" GridPane.columnIndex="3" GridPane.rowIndex="1">
+                        <Label styleClass="stat-number" text="100%" />
+                        <Label styleClass="stat-label" text="Sistem Status" />
+                    </VBox>
+
+                    <columnConstraints>
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="150.0" />
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="150.0" />
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="150.0" />
+                        <ColumnConstraints hgrow="ALWAYS" minWidth="150.0" />
+                    </columnConstraints>
+                    <rowConstraints>
+                        <RowConstraints />
+                        <RowConstraints />
+                    </rowConstraints>
+                </GridPane>
+            </VBox>
+
+            <Separator>
+                <VBox.margin>
+                    <Insets bottom="20.0" top="20.0" />
+                </VBox.margin>
+            </Separator>
+
+            <!-- Main Content Area -->
+            <HBox spacing="20.0" VBox.vgrow="ALWAYS">
+                <!-- Right Column: Recent Activities -->
+                <VBox spacing="15.0" styleClass="dashboard-section" HBox.hgrow="ALWAYS">
+                    <Label styleClass="section-title" text="Aktivitas Terbaru" />
+                    <ScrollPane fitToWidth="true" styleClass="activities-scroll" VBox.vgrow="ALWAYS">
+                        <VBox fx:id="recentActivitiesBox" spacing="10.0">
+                            <!-- Recent activities will be populated by controller -->
+                        </VBox>
+                    </ScrollPane>
+                </VBox>
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

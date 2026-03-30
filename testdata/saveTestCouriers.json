@@ -1,0 +1,33 @@
+[ {
+  "username" : "zanezane",
+  "fullName" : "Tung Tung Tung Sahur",
+  "birthDate" : {
+    "day" : 10,
+    "month" : 10,
+    "year" : 2000
+  },
+  "gender" : "Female",
+  "photo" : "sem.png",
+  "isActive" : true,
+  "joinDate" : {
+    "day" : 20,
+    "month" : 5,
+    "year" : 2024
+  }
+}, {
+  "username" : "durdur",
+  "fullName" : "Bombardilo Crocodilo",
+  "birthDate" : {
+    "day" : 20,
+    "month" : 4,
+    "year" : 1969
+  },
+  "gender" : "Male",
+  "photo" : "bom.png",
+  "isActive" : true,
+  "joinDate" : {
+    "day" : 31,
+    "month" : 2,
+    "year" : 2010
+  }
+} ]

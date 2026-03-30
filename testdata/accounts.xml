@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<accounts>
+    <account>
+        <username>admin01</username>
+        <password>vhfxuh123</password>
+        <profilePicture>admin01.png</profilePicture>
+        <accountType>Admin</accountType>
+    </account>
+    <account>
+        <username>Snowyy46</username>
+        <password>gholYhU1</password>
+        <profilePicture>snowyy46.png</profilePicture>
+        <accountType>Courier</accountType>
+    </account>
+    <account>
+        <username>Kirakuin</username>
+        <password>h{suuhv9</password>
+        <profilePicture>kirakuin.jpg</profilePicture>
+        <accountType>Courier</accountType>
+    </account>
+</accounts>

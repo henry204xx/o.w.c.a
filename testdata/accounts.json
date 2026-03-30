@@ -1,0 +1,16 @@
+[ {
+  "username" : "admin01",
+  "password" : "vhfxuh123",
+  "profilePicture" : "admin01.png",
+  "accountType" : "Admin"
+}, {
+  "username" : "Kirakuin",
+  "password" : "h{suuhv9",
+  "profilePicture" : "kirakuin.jpg",
+  "accountType" : "Courier"
+}, {
+  "username" : "Snowyy46",
+  "password" : "gholYhU1",
+  "profilePicture" : "snowyy46.png",
+  "accountType" : "Courier"
+} ]

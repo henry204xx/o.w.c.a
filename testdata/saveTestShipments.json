@@ -1,0 +1,110 @@
+[ {
+  "shipmentID" : 1,
+  "receiptNumber" : "J42424124312",
+  "origin" : {
+    "country" : "No country",
+    "postalCode" : "No postal code",
+    "city" : "No city",
+    "street" : "No street"
+  },
+  "destination" : {
+    "country" : "No country",
+    "postalCode" : "No postal code",
+    "city" : "No city",
+    "street" : "No street"
+  },
+  "status" : "AwaitingCourier",
+  "creationDate" : "2000-01-01 00:00:00",
+  "updateDate" : "2000-01-01 00:00:00",
+  "senderName" : "John Wick",
+  "senderPhoneNumber" : "0234324223",
+  "receiverName" : "Jane Doe",
+  "receiverPhoneNumber" : "043243252",
+  "parcels" : [ ],
+  "courier" : null,
+  "customsInformation" : null,
+  "logEntries" : [ {
+    "time" : "1999-12-30 00:00:00",
+    "entryStatus" : "AwaitingCourier",
+    "message" : "Created shipment record"
+  }, {
+    "time" : "1999-12-31 00:00:00",
+    "entryStatus" : "Processing",
+    "message" : "Assigned to courier"
+  } ]
+}, {
+  "shipmentID" : 2,
+  "receiptNumber" : "P23423432432",
+  "origin" : {
+    "country" : "No country",
+    "postalCode" : "No postal code",
+    "city" : "No city",
+    "street" : "No street"
+  },
+  "destination" : {
+    "country" : "No country",
+    "postalCode" : "No postal code",
+    "city" : "No city",
+    "street" : "No street"
+  },
+  "status" : "Processing",
+  "creationDate" : "2000-01-01 00:00:00",
+  "updateDate" : "2000-01-01 00:00:00",
+  "senderName" : "Deris Nou",
+  "senderPhoneNumber" : "065433232",
+  "receiverName" : "Velis",
+  "receiverPhoneNumber" : "07923492",
+  "parcels" : [ ],
+  "courier" : null,
+  "customsInformation" : null,
+  "logEntries" : [ {
+    "time" : "1999-12-31 19:00:00",
+    "entryStatus" : "Processing",
+    "message" : "Processing at facility"
+  }, {
+    "time" : "1999-12-31 22:00:00",
+    "entryStatus" : "BeingSent",
+    "message" : "Courier picked up package"
+  } ]
+}, {
+  "shipmentID" : 3,
+  "receiptNumber" : "K23124350533",
+  "origin" : {
+    "country" : "No country",
+    "postalCode" : "No postal code",
+    "city" : "No city",
+    "street" : "No street"
+  },
+  "destination" : {
+    "country" : "No country",
+    "postalCode" : "No postal code",
+    "city" : "No city",
+    "street" : "No street"
+  },
+  "status" : "Processing",
+  "creationDate" : "2000-01-01 00:00:00",
+  "updateDate" : "2000-01-01 00:00:00",
+  "senderName" : "Demina",
+  "senderPhoneNumber" : "4276556",
+  "receiverName" : "Goren",
+  "receiverPhoneNumber" : "3214321421",
+  "parcels" : [ ],
+  "courier" : null,
+  "customsInformation" : {
+    "taxCode" : "5430539",
+    "taxDocument" : "henry.pdf"
+  },
+  "logEntries" : [ {
+    "time" : "1999-12-29 00:00:00",
+    "entryStatus" : "Processing",
+    "message" : "International paperwork completed"
+  }, {
+    "time" : "1999-12-31 00:00:00",
+    "entryStatus" : "BeingSent",
+    "message" : "Shipped to destination country"
+  }, {
+    "time" : "2000-01-01 00:00:00",
+    "entryStatus" : "ArrivedToDestination",
+    "message" : "Delivered to recipient"
+  } ]
+} ]

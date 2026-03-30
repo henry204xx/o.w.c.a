@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fitToWidth="true" styleClass="scroll-pane"
+    xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+    <content>
+        <VBox alignment="TOP_CENTER" prefHeight="521.0" prefWidth="562.0" spacing="16"
+              styleClass="form-container">
+
+            <padding>
+                <Insets bottom="25" left="32" right="32" top="25" />
+            </padding>
+
+            <Label fx:id="textLabel" styleClass="page-title" text="Form Tambah Parsel">
+                <font>
+                    <Font name="System Bold" size="20" />
+                </font>
+            </Label>
+
+            <!-- ID Parsel -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="ID Parsel" />
+                <TextField fx:id="idField" editable="false" promptText="Otomatis/generate" styleClass="text-field" />
+            </VBox>
+
+            <!-- Dimensi -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Dimensi (cm)" />
+                <HBox spacing="5">
+                    <TextField fx:id="lengthField" prefWidth="60" promptText="Panjang" styleClass="text-field" />
+                    <Label text="x" />
+                    <TextField fx:id="widthField" prefWidth="60" promptText="Lebar" styleClass="text-field" />
+                    <Label text="x" />
+                    <TextField fx:id="heightField" prefWidth="60" promptText="Tinggi" styleClass="text-field" />
+                </HBox>
+            </VBox>
+
+            <!-- Berat -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Berat (gram)" />
+                <TextField fx:id="weightField" promptText="Masukkan berat" styleClass="text-field" />
+            </VBox>
+
+            <!-- Volume -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Volume" />
+                <TextField fx:id="volumeField" promptText="Otomatis / isi manual" styleClass="text-field" />
+            </VBox>
+
+            <!-- Jenis Barang -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Jenis Barang" />
+                <TextField fx:id="itemTypeField" promptText="Pilih jenis barang" styleClass="text-field" />
+            </VBox>
+
+            <!-- Status -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Status" />
+                <ComboBox fx:id="statusField" promptText="Status pengiriman" styleClass="combo-box" />
+            </VBox>
+
+            <!-- Tombol Aksi -->
+            <HBox alignment="CENTER_RIGHT" spacing="14" style="-fx-padding: 15 0 0 0;">
+                <Button fx:id="webcamBtn" onAction="#handleAddFromBarcode" text="Add From Webcam" styleClass="button secondary"/>
+                <Button fx:id="cancelBtn" onAction="#handleCancel" text="Batal" styleClass="button secondary"/>
+                <Button fx:id="saveBtn" onAction="#handleSave" styleClass="button primary" text="Simpan" />
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<shipments>
+    <shipment>
+        <shipmentID>1</shipmentID>
+        <receiptNumber>J42424124312</receiptNumber>
+        <origin>
+            <country>No country</country>
+            <postalCode>No postal code</postalCode>
+            <city>No city</city>
+            <street>No street</street>
+        </origin>
+        <destination>
+            <country>No country</country>
+            <postalCode>No postal code</postalCode>
+            <city>No city</city>
+            <street>No street</street>
+        </destination>
+        <status>AwaitingCourier</status>
+        <creationDate>2000-01-01 00:00:00</creationDate>
+        <updateDate>2000-01-01 00:00:00</updateDate>
+        <senderName>John Wick</senderName>
+        <senderPhoneNumber>0234324223</senderPhoneNumber>
+        <receiverName>Jane Doe</receiverName>
+        <receiverPhoneNumber>043243252</receiverPhoneNumber>
+        <parcels/>
+        <courier/>
+        <logEntries>
+            <logEntry>
+                <time>1999-12-30 00:00:00</time>
+                <entryStatus>AwaitingCourier</entryStatus>
+                <message>Created shipment record</message>
+            </logEntry>
+            <logEntry>
+                <time>1999-12-31 00:00:00</time>
+                <entryStatus>Processing</entryStatus>
+                <message>Assigned to courier</message>
+            </logEntry>
+        </logEntries>
+    </shipment>
+    <shipment>
+        <shipmentID>2</shipmentID>
+        <receiptNumber>P23423432432</receiptNumber>
+        <origin>
+            <country>No country</country>
+            <postalCode>No postal code</postalCode>
+            <city>No city</city>
+            <street>No street</street>
+        </origin>
+        <destination>
+            <country>No country</country>
+            <postalCode>No postal code</postalCode>
+            <city>No city</city>
+            <street>No street</street>
+        </destination>
+        <status>Processing</status>
+        <creationDate>2000-01-01 00:00:00</creationDate>
+        <updateDate>2000-01-01 00:00:00</updateDate>
+        <senderName>Deris Nou</senderName>
+        <senderPhoneNumber>065433232</senderPhoneNumber>
+        <receiverName>Velis</receiverName>
+        <receiverPhoneNumber>07923492</receiverPhoneNumber>
+        <parcels/>
+        <courier/>
+        <logEntries>
+            <logEntry>
+                <time>1999-12-31 19:00:00</time>
+                <entryStatus>Processing</entryStatus>
+                <message>Processing at facility</message>
+            </logEntry>
+            <logEntry>
+                <time>1999-12-31 22:00:00</time>
+                <entryStatus>BeingSent</entryStatus>
+                <message>Courier picked up package</message>
+            </logEntry>
+        </logEntries>
+    </shipment>
+    <shipment>
+        <shipmentID>3</shipmentID>
+        <receiptNumber>K23124350533</receiptNumber>
+        <origin>
+            <country>No country</country>
+            <postalCode>No postal code</postalCode>
+            <city>No city</city>
+            <street>No street</street>
+        </origin>
+        <destination>
+            <country>No country</country>
+            <postalCode>No postal code</postalCode>
+            <city>No city</city>
+            <street>No street</street>
+        </destination>
+        <status>Processing</status>
+        <creationDate>2000-01-01 00:00:00</creationDate>
+        <updateDate>2000-01-01 00:00:00</updateDate>
+        <senderName>Demina</senderName>
+        <senderPhoneNumber>4276556</senderPhoneNumber>
+        <receiverName>Goren</receiverName>
+        <receiverPhoneNumber>3214321421</receiverPhoneNumber>
+        <parcels/>
+        <courier/>
+        <customsInformation>
+            <taxCode>5430539</taxCode>
+            <taxDocument>henry.pdf</taxDocument>
+        </customsInformation>
+        <logEntries>
+            <logEntry>
+                <time>1999-12-29 00:00:00</time>
+                <entryStatus>Processing</entryStatus>
+                <message>International paperwork completed</message>
+            </logEntry>
+            <logEntry>
+                <time>1999-12-31 00:00:00</time>
+                <entryStatus>BeingSent</entryStatus>
+                <message>Shipped to destination country</message>
+            </logEntry>
+            <logEntry>
+                <time>2000-01-01 00:00:00</time>
+                <entryStatus>ArrivedToDestination</entryStatus>
+                <message>Delivered to recipient</message>
+            </logEntry>
+        </logEntries>
+    </shipment>
+</shipments>

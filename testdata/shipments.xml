@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<shipments>
+    <shipment>
+        <shipmentID>1</shipmentID>
+        <receiptNumber>P1234567899876</receiptNumber>
+        <origin>
+            <country>Indonesia</country>
+            <postalCode>10110</postalCode>
+            <city>Jakarta</city>
+            <street>Jl. Merdeka No.1</street>
+        </origin>
+        <destination>
+            <country>Indonesia</country>
+            <postalCode>40222</postalCode>
+            <city>Bandung</city>
+            <street>Jl. Asia Afrika No.10</street>
+        </destination>
+        <status>Processing</status>
+        <creationDate>2025-05-22 12:00:00</creationDate>
+        <updateDate>2025-05-22 13:10:00</updateDate>
+        <senderName>Alice</senderName>
+        <senderPhoneNumber>081234567890</senderPhoneNumber>
+        <receiverName>Bob</receiverName>
+        <receiverPhoneNumber>089876543210</receiverPhoneNumber>
+        <parcels>
+            <parcelID>101</parcelID>
+            <parcelID>102</parcelID>
+        </parcels>
+        <courier>Snowyy46</courier>
+        <logEntries>
+            <logEntry>
+                <time>2025-05-29 00:00:00</time>
+                <entryStatus>Processing</entryStatus>
+                <message>Paperwork processing</message>
+            </logEntry>
+        </logEntries>
+    </shipment>
+    <shipment>
+        <shipmentID>2</shipmentID>
+        <receiptNumber>P9876543211234</receiptNumber>
+        <origin>
+            <country>Indonesia</country>
+            <postalCode>12345</postalCode>
+            <city>Surabaya</city>
+            <street>Jl. Pahlawan No.5</street>
+        </origin>
+        <destination>
+            <country>Japan</country>
+            <postalCode>54321</postalCode>
+            <city>Tokyo</city>
+            <street>St. Jean 123</street>
+        </destination>
+        <status>AwaitingCourier</status>
+        <creationDate>2025-05-24 15:00:00</creationDate>
+        <updateDate>2025-05-24 17:30:00</updateDate>
+        <senderName>Charlie</senderName>
+        <senderPhoneNumber>081298765432</senderPhoneNumber>
+        <receiverName>Diana</receiverName>
+        <receiverPhoneNumber>082212345678</receiverPhoneNumber>
+        <parcels>
+            <parcelID>201</parcelID>
+        </parcels>
+        <courier>Kirakuin</courier>
+        <customsInformation>
+            <taxCode>423084208829</taxCode>
+            <taxDocument>sus.pdf</taxDocument>
+        </customsInformation>
+        <logEntries>
+            <logEntry>
+                <time>2024-12-29 00:00:00</time>
+                <entryStatus>Processing</entryStatus>
+                <message>International paperwork completed</message>
+            </logEntry>
+            <logEntry>
+                <time>2024-12-31 00:00:00</time>
+                <entryStatus>BeingSent</entryStatus>
+                <message>Shipped to destination country</message>
+            </logEntry>
+            <logEntry>
+                <time>2024-01-01 00:00:00</time>
+                <entryStatus>ArrivedToDestination</entryStatus>
+                <message>Delivered to recipient</message>
+            </logEntry>
+        </logEntries>
+    </shipment>
+</shipments>

@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fx:id="profileScrollPane" fitToHeight="false" fitToWidth="true" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+  <content>
+    <VBox fx:id="contentArea" styleClass="root profile-page">
+      <padding>
+        <Insets bottom="24.0" left="24.0" right="24.0" top="24.0" />
+      </padding>
+
+      <!-- Profile Header -->
+      <VBox alignment="CENTER" spacing="12.0">
+        <ImageView fx:id="profileImageView" fitHeight="150.0" fitWidth="150.0" style="-fx-background-radius: 50; -fx-effect: dropshadow(gaussian, #58a6ff55, 10, 0.12, 0, 2);" />
+        <Label fx:id="nameLabel" styleClass="page-title" text="Nama Kurir">
+          <font>
+            <Font name="System Bold" size="20.0" />
+          </font>
+        </Label>
+        <Label fx:id="usernameLabel" styleClass="section-title" text="Username: ..." />
+        <Label fx:id="statusLabel" styleClass="field-label" text="Status: ..." />
+        <!-- Button Ganti Profile dengan margin di VBox -->
+        <VBox alignment="TOP_CENTER">
+          <Button fx:id="editProfileBtn" onAction="#handleEditProfile" styleClass="button primary-button" text="Ganti Profile" />
+          <VBox.margin>
+            <Insets top="16.0" />
+          </VBox.margin>
+        </VBox>
+      </VBox>
+
+      <Separator>
+        <VBox.margin>
+          <Insets bottom="24.0" top="24.0" />
+        </VBox.margin>
+      </Separator>
+
+      <!-- Profile Info Card -->
+      <VBox spacing="16.0" style="-fx-background-color: #161b22; -fx-background-radius: 16; -fx-padding: 22 20 22 20; -fx-effect: dropshadow(gaussian, #00000022, 8, 0.09, 0, 2);">
+        <HBox spacing="14.0">
+          <VBox alignment="CENTER_LEFT" spacing="6.0">
+            <Label styleClass="field-label" text="Jenis Kelamin" />
+            <Label fx:id="genderLabel" styleClass="stat-label" />
+          </VBox>
+          <Region HBox.hgrow="ALWAYS" />
+          <VBox alignment="CENTER_LEFT" spacing="6.0">
+            <Label styleClass="field-label" text="Tanggal Lahir" />
+            <Label fx:id="birthLabel" styleClass="stat-label" />
+          </VBox>
+          <Region HBox.hgrow="ALWAYS" />
+          <VBox alignment="CENTER_LEFT" spacing="6.0">
+            <Label styleClass="field-label" text="Tanggal Bergabung" />
+            <Label fx:id="joinLabel" styleClass="stat-label" />
+          </VBox>
+        </HBox>
+        <VBox.margin>
+          <Insets bottom="20.0" />
+        </VBox.margin>
+      </VBox>
+
+      <Region VBox.vgrow="ALWAYS" />
+      <Separator />
+      <Label fx:id="passLabel" styleClass="section-title" text="Ganti Password">
+        <VBox.margin>
+          <Insets bottom="5.0" top="10.0" />
+        </VBox.margin>
+      </Label>
+      <TextField fx:id="passField" promptText="Masukkan password baru" styleClass="text-field">
+        <VBox.margin>
+          <Insets top="5.0" />
+        </VBox.margin>
+      </TextField>
+
+      <!-- Action Buttons Floating -->
+      <VBox alignment="CENTER" spacing="12.0" style="-fx-padding: 14 0 0 0;">
+        <Button fx:id="simpan" onAction="#handleSave" styleClass="button primary-button" text="Simpan" />
+        <Separator />
+        <Button fx:id="backBtn" onAction="#handleBack" styleClass="button secondary" text="Kembali" />
+        <Button fx:id="switchAccountBtn" onAction="#handleSwitchAccount" styleClass="button secondary" text="Ganti Akun" />
+        <Button fx:id="logoutBtn" onAction="#handleLogout" styleClass="button danger" text="Keluar" />
+      </VBox>
+    </VBox>
+  </content>
+</ScrollPane>

@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fitToHeight="false" fitToWidth="true" styleClass="root" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+    <content>
+        <VBox spacing="16.0" styleClass="form-container">
+            <padding>
+                <Insets bottom="14.0" left="18.0" right="18.0" top="14.0" />
+            </padding>
+
+            <!-- Header Section -->
+            <Label styleClass="page-title" text="Detail Pengiriman">
+                <font>
+                    <Font name="System Bold" size="20.0" />
+                </font>
+            </Label>
+            <VBox spacing="8.0">
+                <!-- Tracking ID -->
+                <Label styleClass="field-label" text="ID Pengiriman" />
+                <Label fx:id="trackingIdLabel" styleClass="stat-number">
+                    <font>
+                        <Font name="System Bold" size="24.0" />
+                    </font>
+                </Label>
+                <!-- Shipment Details -->
+                <HBox spacing="10">
+                    <Label minWidth="80" styleClass="field-label" text="Pengirim:" />
+                    <Label fx:id="senderLabel" styleClass="field-label">
+                        <font>
+                            <Font name="System Bold" size="12.0" />
+                        </font>
+                    </Label>
+                </HBox>
+                <HBox spacing="10">
+                    <Label minWidth="80" styleClass="field-label" text="Penerima:" />
+                    <Label fx:id="receiverLabel" styleClass="field-label">
+                        <font>
+                            <Font name="System Bold" size="12.0" />
+                        </font>
+                    </Label>
+                </HBox>
+                <HBox spacing="10">
+                    <Label minWidth="80" styleClass="field-label" text="Kurir:" />
+                    <Label fx:id="courierLabel" styleClass="field-label">
+                        <font>
+                            <Font name="System Bold" size="12.0" />
+                        </font>
+                    </Label>
+                </HBox>
+                <HBox spacing="10">
+                    <Label minWidth="80" styleClass="field-label" text="Status:" />
+                    <Label fx:id="statusLabel" styleClass="field-label">
+                        <font>
+                            <Font name="System Bold" size="12.0" />
+                        </font>
+                    </Label>
+                </HBox>
+            </VBox>
+
+            <!-- Daftar Parsel -->
+            <Label styleClass="section-title" text="Daftar Parsel">
+                <font>
+                    <Font name="System Bold" size="16.0" />
+                </font>
+            </Label>
+            <HBox alignment="CENTER_RIGHT">
+                <Button fx:id="editBtn" onAction="#editShipmentParcels" styleClass="button secondary" text="Edit Parcel">
+                    <HBox.margin>
+                        <Insets bottom="7.0" />
+                    </HBox.margin>
+                </Button>
+            </HBox>
+            <TableView fx:id="parselTable" styleClass="table-view" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="parselIdColumn" prefWidth="120" text="ID" />
+                    <TableColumn fx:id="parselDimensionColumn" prefWidth="150" text="Dimensi (cm)" />
+                    <TableColumn fx:id="parselWeightColumn" prefWidth="120" text="Berat (g)" />
+                    <TableColumn fx:id="parselVolumeColumn" prefWidth="120" text="Volume" />
+                    <TableColumn fx:id="parselItemTypeColumn" prefWidth="150" text="Jenis Barang" />
+                </columns>
+            </TableView>
+
+            <!-- Log Status -->
+            <Label styleClass="section-title" text="Log Status">
+                <font>
+                    <Font name="System Bold" size="16.0" />
+                </font>
+            </Label>
+            <TableView fx:id="logStatusTable" styleClass="table-view" VBox.vgrow="ALWAYS">
+                <columns>
+                    <TableColumn fx:id="datetimeColumn" prefWidth="180" text="Waktu" />
+                    <TableColumn fx:id="statusColumn" prefWidth="150" text="Status" />
+                    <TableColumn fx:id="messageColumn" prefWidth="331.0" text="Pesan" />
+                </columns>
+            </TableView>
+
+            <!-- Footer Section -->
+            <HBox alignment="CENTER_RIGHT" spacing="10" style="-fx-padding: 10 0 0 0;">
+                <Button fx:id="closeBtn" prefWidth="100" styleClass="button secondary" text="Close" />
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<accounts>
+    <account>
+        <username>admin01</username>
+        <password>YxFCZrvkVOIaGwCPrcJMApu4mKbg3nWQmuL0GYdEQwM=</password>
+        <profilePicture>admin01.png</profilePicture>
+        <accountType>Admin</accountType>
+    </account>
+    <account>
+        <username>Kirakuin</username>
+        <password>Sq1rcU2YS5T2XrOOLAIl7rqIJYM4n7ii7I/kM2QpfE0=</password>
+        <profilePicture>kirakuin.jpg</profilePicture>
+        <accountType>Courier</accountType>
+    </account>
+    <account>
+        <username>Snowyy46</username>
+        <password>TrO4wMJRwd2LQ5ljdWuejXnW4XfGjqqViv/WvyiEOEk=</password>
+        <profilePicture>snowyy46.png</profilePicture>
+        <accountType>Courier</accountType>
+    </account>
+</accounts>

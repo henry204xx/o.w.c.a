@@ -1,0 +1,110 @@
+[ {
+  "shipmentID" : 1,
+  "receiptNumber" : "No receipt number",
+  "origin" : {
+    "country" : "Indonesia",
+    "postalCode" : "10110",
+    "city" : "Jakarta",
+    "street" : "Jl. Merdeka No.1"
+  },
+  "destination" : {
+    "country" : "Indonesia",
+    "postalCode" : "40222",
+    "city" : "Bandung",
+    "street" : "Jl. Asia Afrika No.10"
+  },
+  "status" : "ArrivedToDestination",
+  "creationDate" : "2025-05-22 12:00:00",
+  "updateDate" : "2025-05-22 13:10:00",
+  "senderName" : "Alice",
+  "senderPhoneNumber" : "081234567890",
+  "receiverName" : "Bob",
+  "receiverPhoneNumber" : "089876543210",
+  "parcels" : [ ],
+  "courier" : "Snowyy46",
+  "customsInformation" : null,
+  "logEntries" : [ {
+    "time" : "2000-01-01 00:00:00",
+    "entryStatus" : "Processing",
+    "message" : "Paperwork processing"
+  }, {
+    "time" : "2025-06-07 16:20:30",
+    "entryStatus" : "BeingSent",
+    "message" : "meluncur kak"
+  }, {
+    "time" : "2025-06-07 16:21:31",
+    "entryStatus" : "ArrivedToDestination",
+    "message" : "sampai secepat kilat"
+  } ]
+}, {
+  "shipmentID" : 2,
+  "receiptNumber" : "P9876543211234",
+  "origin" : {
+    "country" : "Indonesia",
+    "postalCode" : "12345",
+    "city" : "Surabaya",
+    "street" : "Jl. Pahlawan No.5"
+  },
+  "destination" : {
+    "country" : "Japan",
+    "postalCode" : "54321",
+    "city" : "Tokyo",
+    "street" : "St. Jean 123"
+  },
+  "status" : "ArrivedToDestination",
+  "creationDate" : "2025-05-24 15:00:00",
+  "updateDate" : "2025-05-24 17:30:00",
+  "senderName" : "Charlie",
+  "senderPhoneNumber" : "081298765432",
+  "receiverName" : "Diana",
+  "receiverPhoneNumber" : "082212345678",
+  "parcels" : [ 201 ],
+  "courier" : "Snowyy46",
+  "customsInformation" : {
+    "taxCode" : "423084208829",
+    "taxDocument" : "sus.pdf"
+  },
+  "logEntries" : [ {
+    "time" : "2024-12-29 00:00:00",
+    "entryStatus" : "Processing",
+    "message" : "International paperwork completed"
+  }, {
+    "time" : "2024-12-31 00:00:00",
+    "entryStatus" : "BeingSent",
+    "message" : "Shipped to destination country"
+  }, {
+    "time" : "2024-01-01 00:00:00",
+    "entryStatus" : "ArrivedToDestination",
+    "message" : "Delivered to recipient"
+  } ]
+}, {
+  "shipmentID" : 3,
+  "receiptNumber" : "RCP000000003",
+  "origin" : {
+    "country" : "Indonesia",
+    "postalCode" : "123",
+    "city" : "asal",
+    "street" : "asal"
+  },
+  "destination" : {
+    "country" : "Indonesia",
+    "postalCode" : "1234",
+    "city" : "tujuan",
+    "street" : "tujuana"
+  },
+  "status" : "WaitingConfirmation",
+  "creationDate" : "2025-06-08 20:21:44",
+  "updateDate" : "2025-06-08 20:21:44",
+  "senderName" : "mamat",
+  "senderPhoneNumber" : "1234",
+  "receiverName" : "katiri",
+  "receiverPhoneNumber" : "12345",
+  "parcels" : [ 201 ],
+  "courier" : "Snowyy46",
+  "customsInformation" : null,
+  "logEntries" : [ {
+    "time" : "2025-06-08 20:21:44",
+    "entryStatus" : "WaitingConfirmation",
+    "message" : "Shipment order created"
+  } ]
+} ]

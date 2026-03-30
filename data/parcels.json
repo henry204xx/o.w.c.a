@@ -1,0 +1,41 @@
+[ {
+  "parcelID" : 1,
+  "dimension" : {
+    "length" : 2,
+    "width" : 3,
+    "height" : 4
+  },
+  "weight" : 40,
+  "itemType" : "PC",
+  "status" : "Unregistered"
+}, {
+  "parcelID" : 101,
+  "dimension" : {
+    "length" : 30,
+    "width" : 20,
+    "height" : 10
+  },
+  "weight" : 2500,
+  "itemType" : "Books",
+  "status" : "Registered"
+}, {
+  "parcelID" : 102,
+  "dimension" : {
+    "length" : 40,
+    "width" : 30,
+    "height" : 15
+  },
+  "weight" : 1700,
+  "itemType" : "Laptop",
+  "status" : "Registered"
+}, {
+  "parcelID" : 201,
+  "dimension" : {
+    "length" : 25,
+    "width" : 20,
+    "height" : 12
+  },
+  "weight" : 1500,
+  "itemType" : "Shoes",
+  "status" : "Registered"
+} ]

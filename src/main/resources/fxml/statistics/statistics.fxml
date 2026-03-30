@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane xmlns="http://javafx.com/javafx/23" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.plugin.statistics.StatisticsController">
+   <children>
+      <VBox fx:id="rootVBox" spacing="10.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+
+            <!-- Top Bar -->
+            <HBox spacing="10.0">
+               <children>
+                  <VBox prefWidth="274.0">
+                     <children>
+                        <Label styleClass="page-title" text="Logistic Statistics">
+                           <font>
+                              <Font name="System Bold" size="24.0" />
+                           </font>
+                        </Label>
+                        <Label text="Numerical Analysis on Logistic Components" />
+                     </children>
+                     <HBox.margin>
+                        <Insets left="5.0" top="5.0" />
+                     </HBox.margin>
+                  </VBox>
+
+                  <!-- Spacer -->
+                  <Region HBox.hgrow="ALWAYS" />
+
+                  <!-- Action Buttons -->
+                  <Button fx:id="shipmentBtn" mnemonicParsing="false" onAction="#onStatisticsSectionBtn" text="Shipment" />
+                  <Button fx:id="courierBtn" mnemonicParsing="false" onAction="#onStatisticsSectionBtn" text="Courier" />
+                  <Button fx:id="parcelBtn" mnemonicParsing="false" onAction="#onStatisticsSectionBtn" text="Parcel" />
+               </children>
+            </HBox>
+
+            <!-- Separator between top bar and content -->
+            <Region />
+            <Separator />
+            <Region />
+
+            <!-- Main Content Area -->
+            <HBox maxHeight="Infinity" minHeight="500.0" spacing="10.0" VBox.vgrow="ALWAYS">
+               <children>
+
+                  <!-- Diagram area -->
+                  <Pane fx:id="diagramPanel" HBox.hgrow="ALWAYS" />
+
+                  <!-- Vertical separator -->
+                  <Separator orientation="VERTICAL" prefWidth="2.0" />
+
+                  <!-- Right control panel -->
+                  <VBox fx:id="chooseDiagramPanel" alignment="TOP_CENTER" maxWidth="200.0" minWidth="300.0" prefWidth="200.0" spacing="10.0" HBox.hgrow="NEVER">
+                     <children>
+                        <VBox alignment="TOP_CENTER" spacing="10.0">
+                           <children>
+                              <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" text="Diagram A" />
+                              <Button alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" text="Diagram B" />
+                           </children>
+                        </VBox>
+                        <HBox alignment="CENTER" />
+                     </children>
+                     <padding>
+                        <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                     </padding>
+                  </VBox>
+               </children>
+            </HBox>
+
+         </children>
+
+         <!-- Outer padding around entire VBox -->
+         <padding>
+            <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+         </padding>
+      </VBox>
+   </children>
+</AnchorPane>

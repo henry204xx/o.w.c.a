@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fx:id="scrollPane" fitToWidth="true" styleClass="root" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+
+    <content>
+        <VBox alignment="TOP_CENTER" spacing="18" styleClass="form-container">
+            <padding>
+                <Insets bottom="30" left="30" right="30" top="30" />
+            </padding>
+
+            <!-- Judul Form -->
+            <Label styleClass="page-title" text="Form Edit Pengiriman">
+                <font>
+                    <Font name="System Bold" size="20" />
+                </font>
+            </Label>
+
+            <!-- Tipe Pengiriman -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Tipe Pengiriman" />
+                <ComboBox fx:id="typeField" promptText="Pilih tipe" styleClass="combo-box" />
+            </VBox>
+
+            <!-- Asal & Tujuan -->
+            <HBox spacing="10">
+                <!-- Asal -->
+                <VBox alignment="TOP_LEFT" spacing="5">
+                    <Label styleClass="field-label" text="Asal" />
+                    <TextField fx:id="originCountryField" promptText="Negara Asal" styleClass="text-field" />
+                    <TextField fx:id="originCityField" promptText="Kota Asal" styleClass="text-field" />
+                    <TextField fx:id="originPostalField" promptText="Kode Pos Asal" styleClass="text-field" />
+                    <TextField fx:id="originStreetField" promptText="Jalan Asal" styleClass="text-field" />
+                </VBox>
+                <!-- Tujuan -->
+                <VBox alignment="TOP_LEFT" spacing="5">
+                    <Label styleClass="field-label" text="Tujuan" />
+                    <TextField fx:id="destinationCountryField" promptText="Negara Tujuan" styleClass="text-field" />
+                    <TextField fx:id="destinationCityField" promptText="Kota Tujuan" styleClass="text-field" />
+                    <TextField fx:id="destinationPostalField" promptText="Kode Pos Tujuan" styleClass="text-field" />
+                    <TextField fx:id="destinationStreetField" promptText="Jalan Tujuan" styleClass="text-field" />
+                </VBox>
+            </HBox>
+
+            <!-- Status -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Status" />
+                <ComboBox fx:id="statusField" promptText="Pilih status" styleClass="combo-box" />
+            </VBox>
+
+            <!-- Pengirim & Penerima -->
+            <HBox spacing="10">
+                <VBox alignment="TOP_LEFT" spacing="5">
+                    <Label styleClass="field-label" text="Nama Pengirim" />
+                    <TextField fx:id="senderField" promptText="Nama pengirim" styleClass="text-field" />
+                    <TextField fx:id="senderPhoneField" promptText="No. HP Pengirim" styleClass="text-field" />
+                </VBox>
+                <VBox alignment="TOP_LEFT" spacing="5">
+                    <Label styleClass="field-label" text="Nama Penerima" />
+                    <TextField fx:id="receiverField" promptText="Nama penerima" styleClass="text-field" />
+                    <TextField fx:id="receiverPhoneField" promptText="No. HP Penerima" styleClass="text-field" />
+                </VBox>
+            </HBox>
+
+            <!-- Kurir -->
+            <VBox alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Kurir" />
+                <ComboBox fx:id="courierField" promptText="Pilih kurir" styleClass="combo-box" />
+            </VBox>
+
+            <!-- Pajak -->
+            <VBox fx:id="taxInfoBox" alignment="TOP_LEFT" spacing="5">
+                <Label styleClass="field-label" text="Informasi Pajak" />
+                <TextField fx:id="taxCodeField" promptText="Kode Pajak" styleClass="text-field" />
+
+                <VBox spacing="5">
+                    <Label styleClass="field-label" text="Dokumen Pajak (PDF)" />
+                    <HBox alignment="CENTER_LEFT" spacing="10">
+                        <Button fx:id="uploadTaxDocumentBtn" minWidth="100" styleClass="button secondary" text="Upload PDF" />
+                        <Label fx:id="taxDocumentLabel" styleClass="field-label" text="Belum ada dokumen dipilih" />
+                    </HBox>
+                </VBox>
+            </VBox>
+
+            <!-- Tombol -->
+            <HBox alignment="CENTER_RIGHT" spacing="14" style="-fx-padding: 18 0 0 0;">
+                <Button fx:id="cancelBtn" minWidth="80" styleClass="button secondary" text="Batal" />
+                <Button fx:id="saveBtn" minWidth="80" styleClass="button primary" text="Simpan" />
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.ProgressIndicator?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<StackPane styleClass="root login-root" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.labpro.controller.auth.AccountSwitchController">
+   <children>
+      <VBox alignment="CENTER" maxWidth="1.7976931348623157E308" spacing="28" styleClass="form-container">
+         <padding>
+            <Insets bottom="38" left="38" right="38" top="38" />
+         </padding>
+         <children>
+            <VBox alignment="CENTER" spacing="8">
+               <children>
+                  <Label fx:id="titleLabel" styleClass="page-title" text="O.W.C.A Logistics">
+                     <font>
+                        <Font name="System Bold" size="30.0" />
+                     </font>
+                  </Label>
+                  <Label styleClass="section-title" text="Professional Logistics Management" />
+                  <Label styleClass="section-title" text="Selamat Datang Kembali" />
+                  <Label fx:id="instructionLabel" styleClass="field-label" text="Masukkan kredensial Anda untuk melanjutkan" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" spacing="18" styleClass="login-form-container">
+               <children>
+                  <VBox alignment="TOP_LEFT" spacing="8">
+                     <children>
+                        <Label styleClass="field-label" text="Username" />
+                        <TextField fx:id="switchUsernameField" promptText="Masukkan username" styleClass="text-field" />
+                     </children>
+                  </VBox>
+                  <VBox alignment="TOP_LEFT" spacing="8">
+                     <children>
+                        <Label styleClass="field-label" text="Password" />
+                        <PasswordField fx:id="switchPasswordField" promptText="Masukkan password" styleClass="text-field" />
+                     </children>
+                  </VBox>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" spacing="10">
+               <children>
+                  <Button fx:id="switchButton" maxWidth="Infinity" onAction="#handleLogin" styleClass="button primary" text="Masuk ke Sistem" />
+                  <HBox alignment="CENTER" spacing="10">
+                     <children>
+                        <Button fx:id="clearButton" onAction="#handleClear" styleClass="button secondary" text="Bersihkan" />
+                        <Button styleClass="button secondary" text="Bantuan" />
+                        <Button fx:id="backButton" onAction="#handleBack" styleClass="button secondary" text="Kembali" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" spacing="8">
+               <children>
+                  <ProgressIndicator fx:id="loadingIndicator" maxHeight="28.0" maxWidth="28.0" styleClass="login-progress" visible="false" />
+                  <Label fx:id="statusMessage" styleClass="field-label" text="" />
+               </children>
+            </VBox>
+            <VBox alignment="CENTER" spacing="6">
+               <children>
+                  <HBox alignment="CENTER" spacing="12">
+                     <children>
+                        <Label styleClass="footer-link" text="Tentang Sistem" />
+                        <Label styleClass="footer-separator" text="•" />
+                        <Label styleClass="footer-link" text="Kontak Support" />
+                        <Label styleClass="footer-separator" text="•" />
+                        <Label styleClass="footer-link" text="Kebijakan" />
+                     </children>
+                  </HBox>
+                  <HBox alignment="CENTER" spacing="8">
+                     <children>
+                        <Label fx:id="versionLabel" styleClass="field-label" text="Version 2.0.0" />
+                        <Label styleClass="footer-separator" text="•" />
+                        <Label styleClass="field-label" text="Tubes IF2010 - 2025" />
+                     </children>
+                  </HBox>
+               </children>
+            </VBox>
+         </children>
+      </VBox>
+   </children>
+</StackPane>

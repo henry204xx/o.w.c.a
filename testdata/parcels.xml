@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<parcels>
+    <parcel>
+        <parcelID>101</parcelID>
+        <dimension>
+            <length>30</length>
+            <width>20</width>
+            <height>10</height>
+        </dimension>
+        <weight>2500</weight>
+        <itemType>Books</itemType>
+        <status>Registered</status>
+    </parcel>
+    <parcel>
+        <parcelID>102</parcelID>
+        <dimension>
+            <length>40</length>
+            <width>30</width>
+            <height>15</height>
+        </dimension>
+        <weight>1700</weight>
+        <itemType>Laptop</itemType>
+        <status>Registered</status>
+    </parcel>
+    <parcel>
+        <parcelID>201</parcelID>
+        <dimension>
+            <length>25</length>
+            <width>20</width>
+            <height>12</height>
+        </dimension>
+        <weight>1000</weight>
+        <itemType>Shoes</itemType>
+        <status>Unregistered</status>
+    </parcel>
+</parcels>

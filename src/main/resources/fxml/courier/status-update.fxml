@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fx:id="scrollPane" fitToWidth="true" styleClass="root" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+    <content>
+        <VBox fx:id="contentArea" spacing="18.0" styleClass="status-update-page">
+            <padding>
+                <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+            </padding>
+            
+            <!-- Header -->
+            <HBox alignment="CENTER_LEFT" spacing="20.0" styleClass="header">
+                <VBox>
+                    <Label styleClass="page-title" text="Update Status Pengiriman">
+                        <font>
+                            <Font name="System Bold" size="20.0" />
+                        </font>
+                    </Label>
+                    <Label styleClass="section-title" text="Perbarui status pengiriman yang ditugaskan kepada Anda" />
+                </VBox>
+                <Region HBox.hgrow="ALWAYS" />
+                <Button onAction="#goBackToDashboard" styleClass="button secondary" text="Kembali" />
+                <Button fx:id="refreshBtn" onAction="#refreshData" styleClass="button secondary" text="Refresh" />
+            </HBox>
+            
+            <Separator>
+                <VBox.margin>
+                    <Insets bottom="20.0" top="15.0" />
+                </VBox.margin>
+            </Separator>
+            
+            <!-- Main Content -->
+            <HBox spacing="20.0" VBox.vgrow="ALWAYS">
+                
+                <!-- Left Panel: Update Form -->
+                <VBox spacing="20.0" styleClass="form-container" HBox.hgrow="ALWAYS">
+                    
+                    <!-- Shipment Selection -->
+                    <VBox spacing="10.0">
+                        <Label styleClass="section-title" text="1. Pilih Pengiriman" />
+                        <ComboBox fx:id="shipmentComboBox" maxWidth="Infinity" styleClass="combo-box" />
+                    </VBox>
+                    
+                    <!-- Shipment Details -->
+                    <VBox spacing="15.0">
+                        <Label styleClass="section-title" text="2. Detail Pengiriman" />
+                        <VBox spacing="8.0">
+                            <Label fx:id="shipmentInfoLabel" styleClass="section-title" text="Pilih pengiriman untuk melihat detail" />
+                            <Label fx:id="currentStatusLabel" styleClass="stat-label" text="" />
+                            <Label fx:id="senderInfoLabel" styleClass="field-label" text="" />
+                            <Label fx:id="receiverInfoLabel" styleClass="field-label" text="" />
+                            <Label fx:id="routeInfoLabel" styleClass="field-label" text="" />
+                            <Label fx:id="parcelCountLabel" styleClass="field-label" text="" />
+                        </VBox>
+                    </VBox>
+                    
+                    <!-- Status Update Form -->
+                    <VBox spacing="15.0">
+                        <Label styleClass="section-title" text="3. Update Status" />
+                        
+                        <VBox spacing="8.0">
+                            <Label styleClass="field-label" text="Status Baru:" />
+                            <ComboBox fx:id="newStatusComboBox" maxWidth="Infinity" styleClass="combo-box" />
+                        </VBox>
+                        
+                        <VBox spacing="8.0">
+                            <Label styleClass="field-label" text="Pesan/Keterangan:" />
+                            <TextArea fx:id="messageTextArea" prefRowCount="3" promptText="Masukkan pesan atau keterangan untuk update status..." styleClass="text-area" wrapText="true" />
+                        </VBox>
+                        
+                        <Button fx:id="updateStatusBtn" maxWidth="Infinity" onAction="#updateShipmentStatus" styleClass="button primary" text="Update Status" />
+                    </VBox>
+                </VBox>
+                
+                <!-- Right Panel: Status History -->
+                <VBox prefWidth="300.0" spacing="15.0" styleClass="form-container" HBox.hgrow="NEVER">
+                    <Label styleClass="section-title" text="Riwayat Status" />
+                    <ListView fx:id="statusHistoryList" styleClass="list-view" VBox.vgrow="ALWAYS">
+                        <placeholder>
+                            <Label styleClass="field-label" text="Pilih pengiriman untuk melihat riwayat" />
+                        </placeholder>
+                    </ListView>
+                </VBox>
+            </HBox>
+        </VBox>
+    </content>
+</ScrollPane>

@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.CheckBox?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ListView?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.Separator?>
+<?import javafx.scene.control.Spinner?>
+<?import javafx.scene.control.TextArea?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.Region?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<ScrollPane fitToWidth="true" styleClass="settings-page" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   
+   <VBox spacing="20.0" styleClass="settings-container">
+      <padding>
+         <Insets bottom="20.0" left="20.0" right="20.0" top="20.0" />
+      </padding>
+      
+      <!-- Header -->
+      <VBox spacing="10.0" styleClass="page-header">
+         <Label styleClass="page-title" text="Pengaturan Sistem">
+            <font>
+               <Font name="System Bold" size="20.0" />
+            </font>
+         </Label>
+         <Label styleClass="page-subtitle" text="Konfigurasi sistem, plugin, dan penyimpanan data" />
+      </VBox>
+      
+      <Separator />
+      
+      <!-- Data Storage Settings -->
+      <VBox spacing="15.0" styleClass="settings-section">
+         <Label styleClass="section-title" text="📁 Penyimpanan Data" />
+         
+         <GridPane hgap="15.0" vgap="10.0">
+            <columnConstraints>
+               <ColumnConstraints minWidth="120.0" />
+               <ColumnConstraints hgrow="ALWAYS" />
+               <ColumnConstraints />
+            </columnConstraints>
+            
+            <Label styleClass="settings-label" text="Lokasi Data:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <TextField fx:id="dataPathField" promptText="Path folder data" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            <Button fx:id="browseDataPathBtn" styleClass="browse-btn" text="Browse" GridPane.columnIndex="2" GridPane.rowIndex="0" />
+            
+            <Label styleClass="settings-label" text="Format File:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <ComboBox fx:id="fileFormatCombo" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            
+            <Label styleClass="settings-label" text="Lokasi Aktual:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <Label fx:id="dataLocationLabel" styleClass="info-label" text="/path/to/data" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <rowConstraints>
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+            </rowConstraints>
+         </GridPane>
+         
+         <HBox spacing="10.0">
+            <Button fx:id="saveDataSettingsBtn" styleClass="action-btn primary" text="Terapkan Pengaturan" />
+            <Button fx:id="loadDataBtn" styleClass="action-btn secondary" text="Muat Ulang Data" />
+            <Button fx:id="exportDataBtn" styleClass="action-btn info" text="Export Data" />
+         </HBox>
+      </VBox>
+      
+      <Separator />
+      
+      <!-- Plugin Management -->
+      <VBox spacing="15.0" styleClass="settings-section">
+         <Label styleClass="section-title" text="🔌 Manajemen Plugin" />
+         
+         <HBox spacing="15.0">
+            <!-- Plugin List -->
+            <VBox spacing="10.0" HBox.hgrow="ALWAYS">
+               <Label styleClass="subsection-title" text="Plugin Terinstal" />
+               
+               <ListView fx:id="loadedPluginsList" prefHeight="150.0" styleClass="plugin-list">
+                  <placeholder>
+                     <Label styleClass="no-data-label" text="Belum ada plugin yang dimuat" />
+                  </placeholder>
+               </ListView>
+               
+               <HBox spacing="10.0">
+                  <Button fx:id="loadPluginBtn" styleClass="action-btn primary" text="+ Load Plugin" />
+                  <Button fx:id="removePluginBtn" styleClass="action-btn danger" text="- Remove" />
+               </HBox>
+            </VBox>
+            
+            <!-- Plugin Info -->
+            <VBox fx:id="pluginInfoBox" spacing="10.0" styleClass="plugin-info" HBox.hgrow="ALWAYS">
+               <Label styleClass="subsection-title" text="Informasi Plugin" />
+               
+               <Label fx:id="selectedPluginLabel" styleClass="plugin-name" text="No plugin selected" />
+               
+               <Label styleClass="info-label" text="Deskripsi:" />
+               <TextArea fx:id="pluginDescriptionArea" editable="false" prefRowCount="6" styleClass="description-area" wrapText="true" />
+            </VBox>
+         </HBox>
+      </VBox>
+      
+      <Separator />
+      
+      <!-- Application Settings -->
+      <VBox spacing="15.0" styleClass="settings-section">
+         <Label styleClass="section-title" text="⚙Pengaturan Aplikasi" />
+         
+         <GridPane hgap="15.0" vgap="10.0">
+            <columnConstraints>
+               <ColumnConstraints minWidth="150.0" />
+               <ColumnConstraints hgrow="ALWAYS" />
+            </columnConstraints>
+            
+            <Label styleClass="settings-label" text="Auto Save:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <HBox alignment="CENTER_LEFT" spacing="10.0" GridPane.columnIndex="1" GridPane.rowIndex="0">
+               <CheckBox fx:id="autoSaveCheckBox" text="Aktifkan auto save" />
+               <Label text="Interval:" />
+               <Spinner fx:id="autoSaveIntervalSpinner" />
+               <Label text="menit" />
+            </HBox>
+            
+            <Label styleClass="settings-label" text="Logging:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <CheckBox fx:id="enableLoggingCheckBox" text="Aktifkan logging sistem" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            
+            <Label styleClass="settings-label" text="Theme:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <ComboBox fx:id="themeCombo" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <rowConstraints>
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+            </rowConstraints>
+         </GridPane>
+         
+         <HBox spacing="10.0">
+            <Button onAction="#applySettings" styleClass="action-btn primary" text="Terapkan Pengaturan" />
+            <Button onAction="#resetToDefaults" styleClass="action-btn warning" text="Reset ke Default" />
+         </HBox>
+      </VBox>
+      
+      <Separator />
+      
+      <!-- System Information -->
+      <VBox spacing="15.0" styleClass="settings-section">
+         <HBox alignment="CENTER_LEFT" spacing="10.0">
+            <Label styleClass="section-title" text="ℹInformasi Sistem" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Button onAction="#refreshSystemInfo" styleClass="refresh-btn small" text="🔄 Refresh" />
+         </HBox>
+         
+         <GridPane hgap="15.0" styleClass="system-info-grid" vgap="8.0">
+            <columnConstraints>
+               <ColumnConstraints minWidth="120.0" />
+               <ColumnConstraints hgrow="ALWAYS" />
+            </columnConstraints>
+            
+            <Label styleClass="info-label" text="Java Version:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <Label fx:id="javaVersionLabel" styleClass="info-value" text="Unknown" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+            
+            <Label styleClass="info-label" text="JavaFX Version:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <Label fx:id="javafxVersionLabel" styleClass="info-value" text="Unknown" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            
+            <Label styleClass="info-label" text="Memory Usage:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <Label fx:id="memoryUsageLabel" styleClass="info-value" text="0 MB / 0 MB" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            
+            <Label styleClass="info-label" text="Data Location:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <Label fx:id="dataLocationLabel" styleClass="info-value path" text="/path/to/data" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <rowConstraints>
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+               <RowConstraints />
+            </rowConstraints>
+         </GridPane>
+      </VBox>
+      
+   </VBox>
+</ScrollPane>

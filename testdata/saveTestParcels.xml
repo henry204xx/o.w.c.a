@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<parcels>
+    <parcel>
+        <parcelID>1</parcelID>
+        <dimension>
+            <length>10</length>
+            <width>10</width>
+            <height>10</height>
+        </dimension>
+        <weight>100</weight>
+        <itemType>Clothes</itemType>
+        <status>Registered</status>
+    </parcel>
+    <parcel>
+        <parcelID>2</parcelID>
+        <dimension>
+            <length>20</length>
+            <width>30</width>
+            <height>10</height>
+        </dimension>
+        <weight>100</weight>
+        <itemType>Food</itemType>
+        <status>Unregistered</status>
+    </parcel>
+</parcels>

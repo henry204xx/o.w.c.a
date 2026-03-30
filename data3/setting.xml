@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<setting>
+    <dataPath>C:\Users\HP\IdeaProjects\if2010-tubes-2-2425-xxi\data3</dataPath>
+    <fileFormat>xml</fileFormat>
+    <autoSaveInterval>6</autoSaveInterval>
+    <theme>Quantum Light</theme>
+    <plugins>
+        <plugin>dummy1</plugin>
+        <plugin>dummy2</plugin>
+    </plugins>
+</setting>

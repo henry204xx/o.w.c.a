@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<couriers>
+    <courier>
+        <username>zanezane</username>
+        <fullName>Tung Tung Tung Sahur</fullName>
+        <birthDate>
+            <day>10</day>
+            <month>10</month>
+            <year>2000</year>
+        </birthDate>
+        <gender>Female</gender>
+        <photo>sem.png</photo>
+        <isActive>true</isActive>
+        <joinDate>
+            <day>20</day>
+            <month>5</month>
+            <year>2024</year>
+        </joinDate>
+    </courier>
+    <courier>
+        <username>durdur</username>
+        <fullName>Bombardilo Crocodilo</fullName>
+        <birthDate>
+            <day>20</day>
+            <month>4</month>
+            <year>1969</year>
+        </birthDate>
+        <gender>Male</gender>
+        <photo>bom.png</photo>
+        <isActive>true</isActive>
+        <joinDate>
+            <day>31</day>
+            <month>2</month>
+            <year>2010</year>
+        </joinDate>
+    </courier>
+</couriers>

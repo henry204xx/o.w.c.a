@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<accounts>
+    <account>
+        <username>bantingtulang</username>
+        <password>HidupUntukKerja</password>
+        <profilePicture>budakkorporat.png</profilePicture>
+        <accountType>Courier</accountType>
+    </account>
+    <account>
+        <username>helix</username>
+        <password>My lord</password>
+        <profilePicture>more.png</profilePicture>
+        <accountType>Admin</accountType>
+    </account>
+</accounts>

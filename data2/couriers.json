@@ -1,0 +1,33 @@
+[ {
+  "username" : "Kirakuin",
+  "fullName" : "Kusanagi Nene",
+  "birthDate" : {
+    "day" : 17,
+    "month" : 9,
+    "year" : 1995
+  },
+  "gender" : "Female",
+  "photo" : "kirakuin.jpg",
+  "isActive" : false,
+  "joinDate" : {
+    "day" : 25,
+    "month" : 1,
+    "year" : 2022
+  }
+}, {
+  "username" : "Snowyy46",
+  "fullName" : "Emu Ootori",
+  "birthDate" : {
+    "day" : 4,
+    "month" : 2,
+    "year" : 1999
+  },
+  "gender" : "Male",
+  "photo" : "snowyy46.png",
+  "isActive" : true,
+  "joinDate" : {
+    "day" : 12,
+    "month" : 11,
+    "year" : 2023
+  }
+} ]

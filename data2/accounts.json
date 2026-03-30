@@ -1,0 +1,16 @@
+[ {
+  "username" : "admin01",
+  "password" : "YxFCZrvkVOIaGwCPrcJMApu4mKbg3nWQmuL0GYdEQwM=",
+  "profilePicture" : "admin01.png",
+  "accountType" : "Admin"
+}, {
+  "username" : "Kirakuin",
+  "password" : "Sq1rcU2YS5T2XrOOLAIl7rqIJYM4n7ii7I/kM2QpfE0=",
+  "profilePicture" : "kirakuin.jpg",
+  "accountType" : "Courier"
+}, {
+  "username" : "Snowyy46",
+  "password" : "TrO4wMJRwd2LQ5ljdWuejXnW4XfGjqqViv/WvyiEOEk=",
+  "profilePicture" : "snowyy46.png",
+  "accountType" : "Courier"
+} ]
