@@ -1,6 +1,5 @@
-<!-- # TUBES 2 OOP MENJADI ADMIN DARI BLACK COMPANY ?!? -->
 
-# O.W.C.A Logistics - IF2010 Pemrograman Berorientasi Objek
+# O.W.C.A Logistics
 
 <p align="center">
   <img src="https://github.com/user-attachments/assets/fcdc9c42-4009-4799-b1f0-954c612e80f8" width="200" alt="logo-xxi">
